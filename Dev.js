@@ -10,15 +10,15 @@ const API_BASE_URL = "http://localhost:8080/api";
 const VEICULOS = [
     {
         id: 1,
-        marca: "Fiat",
-        modelo: "Fiat Cronos Drive 1.3",
-        ano: 2024,
-        km: 29000,
-        preco: 91900,
+        marca: "BYD",
+        modelo: "BYD Dolphin mini GS 38 KWH AUT",
+        ano: 2026,
+        km: 22000,
+        preco: 108900,
         cambio: "Automático",
-        img: "Fiat Cronos principal.jpeg",
-        galeria: ["cronos-principal.jpeg", "cronos-detalhes-1.jpeg", "cronos-detalhes-2.jpeg", "cronos-detalhes-3.jpeg", "cronos-detalhes-4.jpeg", "cronos-detalhes-5.jpeg", "cronos-detalhes-6.jpeg", "cronos-detalhes-7.jpeg"],
-        specs: { cor: "Branco", combustivel: "Flex", portas: "4" }
+        img: "byd_1.png",
+        galeria: ["byd_1.png", "byd_2.png", "byd_3.png", "byd_4.png","byd_7.png", "byd_8.png", "byd_5.png", "byd_6.png"],
+        specs: { cor: "Branco", combustivel: "Elétrico", portas: "4" }
     },
     {
         id: 2,
@@ -106,15 +106,15 @@ const VEICULOS = [
     },
     {
         id: 9,
-        marca: "Audi",
-        modelo: "Q3 Performance Black",
-        ano: 2023,
-        km: 8000,
-        preco: 295000,
+        marca: "Honda",
+        modelo: "Honda City hatch EXL 1.5 flex AUT",
+        ano: 2025,
+        km: 47000,
+        preco: 114900,
         cambio: "Automático",
-        img: "https://images.unsplash.com/photo-1541348263662-e0c8643c21ee?auto=format&fit=crop&q=80&w=800",
-        galeria: [],
-        specs: { cor: "Cinza", combustivel: "Gasolina", portas: "4" }
+        img: "city2_1.png",
+        galeria: ["city2_1.png", "city2_2.png", "city2_3.png", "city2_4.png", "city2_5.png", "city2_6.png", "city2_7.png", "city2_8.png"],
+        specs: { cor: "Cinza", combustivel: "Flex", portas: "4" }
     },
     {
         id: 10,

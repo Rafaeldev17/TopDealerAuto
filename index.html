@@ -330,7 +330,8 @@
                                 <button class="nav-arrow nav-arrow-left" onclick="window.mudarImagem(-1)">
                                     <i class="bi bi-chevron-left"></i>
                                 </button>
-                                <img id="viewMainImage" src="cronos-detalhes-1.jpeg" class="img-fluid rounded-3 w-100 shadow-sm" alt="Imagem Principal" style="max-height: 450px; object-fit: cover;">
+                                <img id="viewMainImage" src="cronos-detalhes-1.jpeg" class="img-fluid rounded-3 w-100 shadow-sm" alt="Imagem Principal" style="max-height: 450px; object-fit: cover;"
+                                 style="max-height: 450px; object-fit: cover;" onclick="window.abrirLightbox()" title="Clique para ampliar">
                                 <button class="nav-arrow nav-arrow-right" onclick="window.mudarImagem(1)">
                                     <i class="bi bi-chevron-right"></i>
                                 </button>
@@ -382,5 +383,16 @@
             </div>
         </div>
     </div>
+    <div id="lightbox" class="lightbox" onclick="if (event.target === this) window.fecharLightbox()">
+    <button class="lightbox-close" onclick="window.fecharLightbox()" aria-label="Fechar">&times;</button>
+    <button class="nav-arrow nav-arrow-left" onclick="window.lightboxMudar(-1)" aria-label="Anterior">
+        <i class="bi bi-chevron-left"></i>
+    </button>
+    <img id="lightboxImg" class="lightbox-img" alt="Foto ampliada">
+    <button class="nav-arrow nav-arrow-right" onclick="window.lightboxMudar(1)" aria-label="Próxima">
+        <i class="bi bi-chevron-right"></i>
+    </button>
+    <span id="lightboxContador" class="lightbox-contador"></span>
+</div>
 </body>
 </html>

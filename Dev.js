@@ -702,4 +702,42 @@ window.atualizarDisplayImagem = function() {
             t.classList.remove("active");
         }
     });
+
+
+
+    window.abrirLightbox = function () {
+    if (!galeriaAtual || galeriaAtual.length === 0) return;
+    document.getElementById("lightbox").classList.add("aberto");
+    atualizarLightbox();
+};
+
+window.fecharLightbox = function () {
+    document.getElementById("lightbox").classList.remove("aberto");
+};
+
+window.lightboxMudar = function (direcao) {
+    window.mudarImagem(direcao);   // reaproveita sua lógica (atualiza modal e miniaturas)
+    atualizarLightbox();
+};
+
+function atualizarLightbox() {
+    document.getElementById("lightboxImg").src = galeriaAtual[indiceImagemAtual];
+    document.getElementById("lightboxContador").innerText =
+        `${indiceImagemAtual + 1} / ${galeriaAtual.length}`;
+}
+
+// Teclado: ESC fecha só a foto (não o modal), setas navegam
+document.addEventListener("keydown", function (e) {
+    const lb = document.getElementById("lightbox");
+    if (!lb || !lb.classList.contains("aberto")) return;
+
+    if (e.key === "Escape") {
+        e.stopImmediatePropagation();
+        window.fecharLightbox();
+    } else if (e.key === "ArrowLeft") {
+        window.lightboxMudar(-1);
+    } else if (e.key === "ArrowRight") {
+        window.lightboxMudar(1);
+    }
+}, true);
 };

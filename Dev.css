@@ -405,3 +405,45 @@ body {
     background-color: var(--footer-bottom-bg);
     color: #D6DBDF;
 }
+/* Foto ampliada */
+#viewMainImage { cursor: zoom-in; }
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000; /* acima do modal do Bootstrap (1055) */
+}
+.lightbox.aberto { display: flex; }
+
+.lightbox-img {
+    max-width: 94vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 14px;
+    right: 22px;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2.4rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.lightbox-contador {
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+}

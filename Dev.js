@@ -118,15 +118,15 @@ const VEICULOS = [
     },
     {
         id: 10,
-        marca: "Hyundai",
-        modelo: "HB20 Platinum Plus",
-        ano: 2023,
-        km: 10000,
-        preco: 105000,
+        marca: "Toyota",
+        modelo: "Toyota Corolla GLI 1.8 flex AUT",
+        ano: 2016,
+        km: 121000,
+        preco: 76900,
         cambio: "Automático",
-        img: "https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=800",
-        galeria: [],
-        specs: { cor: "Prata", combustivel: "Flex", portas: "4" }
+        img: "corolla_1.png",
+        galeria: ["corolla_1.png", "corolla_2.png", "corolla_3.png", "corolla_4.png", "corolla_5.png", "corolla_6.png", "corolla_7.png", "corolla_8.png",],
+        specs: { cor: "Preto", combustivel: "Flex", portas: "4" }
     }
 ];
 

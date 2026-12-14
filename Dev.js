@@ -127,7 +127,31 @@ const VEICULOS = [
         img: "corolla_1.png",
         galeria: ["corolla_1.png", "corolla_2.png", "corolla_3.png", "corolla_4.png", "corolla_5.png", "corolla_6.png", "corolla_7.png", "corolla_8.png",],
         specs: { cor: "Preto", combustivel: "Flex", portas: "4" }
-    }
+    },
+    {
+        id: 11,
+        marca: "Toyota",
+        modelo: "Toyota Corolla XEI 2.0 flex AUT",
+        ano: 2022,
+        km: 90000,
+        preco: 107900,
+        cambio: "Automático",
+        img: "corolla2_1.png",
+        galeria: ["corolla2_1.png", "corolla2_2.png", "corolla2_3.png", "corolla2_4.png", "corolla2_5.png", "corolla2_6.png", "corolla2_7.png", "corolla2_8.png"],
+        specs: {cor:"Prata", combustivel: "Flex", portas:"4"}
+    },
+    {
+        id: 12,
+        marca: "Honda",
+        modelo: "Honda Civic LXR 2.0 flex AUT",
+        ano: 2016,
+        km: 138000,
+        preco: 75900,
+        cambio: "Automático",
+        img: "civic_1.png",
+        galeria: ["civic_1.png", "civic_2.png", "civic_3.png", "civic_4.png", "civic_5.png", "civic_6.png", "civic_7.png", "civic_8.png"],
+        specs: {cor:"Branco", combustivel: "Flex", portas:"4"}
+    },
 ];
 
 // 2. Estado da Aplicação

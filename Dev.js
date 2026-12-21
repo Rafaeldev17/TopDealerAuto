@@ -142,15 +142,15 @@ const VEICULOS = [
     },
     {
         id: 12,
-        marca: "Honda",
-        modelo: "Honda Civic LXR 2.0 flex AUT",
-        ano: 2016,
-        km: 138000,
-        preco: 75900,
-        cambio: "Automático",
-        img: "civic_1.png",
-        galeria: ["civic_1.png", "civic_2.png", "civic_3.png", "civic_4.png", "civic_5.png", "civic_6.png", "civic_7.png", "civic_8.png"],
-        specs: {cor:"Branco", combustivel: "Flex", portas:"4"}
+        marca: "Peugeot",
+        modelo: "Peugeot 208 Style 1.0 flex",
+        ano: 2024,
+        km: 50000,
+        preco: 72900,
+        cambio: "Manual",
+        img: "peugeot_1.png",
+        galeria: ["peugeot_1.png", "peugeot_2.png", "peugeot_3.png", "peugeot_4.png", "peugeot_5.png", "peugeot_6.png", "peugeot_7.png", "peugeot_8.png"],
+        specs: {cor:"Prata", combustivel: "Flex", portas:"4"}
     },
 ];
 

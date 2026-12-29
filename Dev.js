@@ -152,6 +152,42 @@ const VEICULOS = [
         galeria: ["peugeot_1.png", "peugeot_2.png", "peugeot_3.png", "peugeot_4.png", "peugeot_5.png", "peugeot_6.png", "peugeot_7.png", "peugeot_8.png"],
         specs: {cor:"Prata", combustivel: "Flex", portas:"4"}
     },
+    {
+        id: 13,
+        marca: "Mitsubishi",
+        modelo: "Mitsubishi Eclipse Cross 1.5 Turbo AUT AWD",
+        ano: 2020,
+        km: 75000,
+        preco: 99900,
+        cambio: "Automático",
+        img: "mitsubishi_1.png",
+        galeria: ["mitsubishi_1.png", "mitsubishi_2.png", "mitsubishi_3.png", "mitsubishi_4.png", "mitsubishi_5.png", "mitsubishi_6.png", "mitsubishi_7.png", "mitsubishi_8.png"],
+        specs: {cor:"Branco", combustivel: "Gasolina", portas:"4"}
+    },
+    {
+        id: 14,
+        marca: "Fiat",
+        modelo: "Fiat 500 Cult 1.4 Flex Manual",
+        ano: 2013,
+        km: 106000,
+        preco: 43900,
+        cambio: "Manual",
+        img: "fiat_1.png",
+        galeria: ["fiat_1.png", "fiat_2.png", "fiat_3.png", "fiat_4.png", "fiat_5.png", "fiat_6.png", "fiat_7.png", "fiat_8.png"],
+        specs: {cor:"Preto", combustivel: "Flex", portas:"2"}
+    },
+    {
+        id: 15,
+        marca: "GWM",
+        modelo: "GWM Haval H6 GT 1.5 Turbo Híbrido AUT",
+        ano: 2024,
+        km: 34000,
+        preco: 196900,
+        cambio: "Automático",
+        img: "haval_1.png",
+        galeria: ["haval_1.png", "haval_2.png", "haval_3.png", "haval_4.png", "haval_5.png", "haval_6.png", "haval_7.png", "haval_8.png"],
+        specs: {cor:"Prata", combustivel: "Híbrido", portas:"4"}
+    },
 ];
 
 // 2. Estado da Aplicação
